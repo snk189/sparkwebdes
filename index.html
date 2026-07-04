@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SPARK: IUCEE-RVCE Student Chapter — Studying Through Projects and Activities for Renewing Knowledge" />
+  <title>SPARK — IUCEE-RVCE Student Chapter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="light-premium">
+  <div class="mouse-glow" id="mouseGlow"></div>
+  <div class="page-transition" id="pageTransition"></div>
+
+  <!-- NAVBAR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- PRELOADER -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <img src="spark.png" alt="SPARK" class="pre-logo" />
+      <div class="pre-wordmark">
+        <span class="pl-s">S</span><span class="pl-p">P</span><span class="pl-a">A</span><span class="pl-r">R</span><span class="pl-k">K</span>
+      </div>
+      <div class="pre-bar"><div class="pre-fill"></div></div>
+      <p class="pre-sub">IUCEE · RVCE Student Chapter</p>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <img src="spark.png" alt="SPARK" class="nav-logo-img" />
+        <div class="nav-logo-text">
+          <span class="nlt-main">SPARK</span>
+          <span class="nlt-sub">IUCEE · RVCE</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nl" data-s="home">Home</a></li>
+        <li><a href="#" class="nl">Office Bearers</a></li>
+        <li><a href="#" class="nl">Wings</a></li>
+        <li><a href="#" class="nl">Activities &amp; Events</a></li>
+        <li><a href="#" class="nl">Podcasts</a></li>
+        <li><a href="#" class="nl">More</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Join SPARK</a>
+      <button class="ham" id="ham" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════
+       HERO
+  ══════════════════════════════════ -->
+  <section class="hero" id="home">
+    <canvas id="heroCanvas" class="hero-canvas"></canvas>
+    <div class="hero-blob b1"></div>
+    <div class="hero-blob b2"></div>
+    <div class="hero-blob b3"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-pulse"></span>
+        IUCEE-RVCE Student Chapter · Est. 2021
+      </div>
+      <h1 class="hero-h1">
+        <span class="hl"><span class="hw">Ignite</span> <span class="hw hi">Your</span></span>
+        <span class="hl"><span class="hw">Engineering</span></span>
+        <span class="hl"><span class="hw grad">Journey</span></span>
+      </h1>
+      <p class="hero-sub">
+        <strong>S</strong>tudying through <strong>P</strong>rojects and <strong>A</strong>ctivities
+        for <strong>R</strong>enewing <strong>K</strong>nowledge
+      </p>
+      <div class="hero-btns">
+        <a href="#about" class="btn-pri">Explore SPARK <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+        <a href="#dignitaries" class="btn-sec">Read Messages</a>
+      </div>
+    </div>
+
+    <div class="hero-card-wrap">
+      <div class="hero-card" id="heroCard">
+        <div class="hc-inner" id="hcInner">
+          <div class="hc-grid"></div>
+          <div class="hc-glow"></div>
+          <div class="hc-rings">
+            <div class="hcr r1"></div>
+            <div class="hcr r2"></div>
+            <div class="hcr r3"></div>
+          </div>
+          <img src="spark.png" alt="SPARK" class="hc-logo" />
+          <div class="hc-label">2024 – 25</div>
+          <div class="hc-fi f1">🚀</div>
+          <div class="hc-fi f2">💡</div>
+          <div class="hc-fi f3">⚡</div>
+          <div class="hc-fi f4">🔬</div>
+          <div class="hc-shimmer"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="sh-mouse"><div class="sh-wheel"></div></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span>🚀 Innovation</span>
+      <span>💡 Projects</span>
+      <span>🌍 Sustainability</span>
+      <span>⚡ Workshops</span>
+      <span>🎤 Podcasts</span>
+      <span>🏆 Competitions</span>
+      <span>🚀 Innovation</span>
+      <span>💡 Projects</span>
+      <span>🌍 Sustainability</span>
+      <span>⚡ Workshops</span>
+      <span>🎤 Podcasts</span>
+      <span>🏆 Competitions</span>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════
+       BENTO GRID — Vision / Mission / About / Timeline
+  ══════════════════════════════════ -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="sec-head anim" data-anim="up">
+        <span class="sec-tag">Who We Are</span>
+        <h2 class="sec-title">Redefining Engineering<br/><em>Education Together</em></h2>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Vision -->
+        <div class="bento-card b-vision anim" data-anim="left">
+          <div class="bento-icon">👁️</div>
+          <h3 class="bento-title">Vision</h3>
+          <p class="bento-text">Believe in studying through projects and activities for renewing knowledge — fostering a culture of curiosity and continuous growth among engineering students.</p>
+        </div>
+
+        <!-- Mission -->
+        <div class="bento-card b-mission anim" data-anim="up" data-delay="100">
+          <div class="bento-icon">🎯</div>
+          <h3 class="bento-title">Mission</h3>
+          <p class="bento-text">Aim to enrich and enhance our community through technical and cultural diversity, curiosity, and the overall development of engineering students. Innovations by out-of-the-box thinking.</p>
+        </div>
+
+        <!-- Stats Block -->
+        <div class="bento-card b-stats anim" data-anim="right" data-delay="200">
+          <div class="cstat"><span class="cstat-n js-counter" data-t="500">0</span><span class="cstat-p">+</span><p>Members</p></div>
+          <div class="cstat"><span class="cstat-n js-counter" data-t="80">0</span><span class="cstat-p">+</span><p>Events</p></div>
+          <div class="cstat"><span class="cstat-n js-counter" data-t="6">0</span><span class="cstat-p"></span><p>Wings</p></div>
+          <div class="cstat"><span class="cstat-n js-counter" data-t="4">0</span><span class="cstat-p">+</span><p>Years</p></div>
+        </div>
+
+        <!-- Timeline / Journey -->
+        <div class="bento-card b-timeline anim" data-anim="left" data-delay="100">
+          <h3 class="bento-title">Our Journey</h3>
+          <div class="tl-wrap">
+            <div class="tl-item"><div class="tl-dot"></div><div class="tl-content"><span class="tl-year">2021</span><span class="tl-desc">Founded</span></div></div>
+            <div class="tl-item"><div class="tl-dot"></div><div class="tl-content"><span class="tl-year">2022</span><span class="tl-desc">100+ Members</span></div></div>
+            <div class="tl-item"><div class="tl-dot"></div><div class="tl-content"><span class="tl-year">2023</span><span class="tl-desc">New Wings</span></div></div>
+            <div class="tl-item"><div class="tl-dot"></div><div class="tl-content"><span class="tl-year">2024</span><span class="tl-desc">80+ Events</span></div></div>
+            <div class="tl-item"><div class="tl-dot"></div><div class="tl-content"><span class="tl-year">2025</span><span class="tl-desc">500+ Members</span></div></div>
+          </div>
+        </div>
+
+        <!-- About Text -->
+        <div class="bento-card b-about anim" data-anim="up" data-delay="200">
+          <div class="bento-icon">🎓</div>
+          <h3 class="bento-title">About SPARK RVCE</h3>
+          <p class="bento-text">SPARK is the IUCEE Student Chapter at RV College of Engineering, Bengaluru. We bridge academia and industry through hands-on learning and collaborative innovation.</p>
+          <p class="bento-text">By adopting a practical approach to problem-solving and fostering unique ideas, the chapter motivates students to undertake projects beneficial to society. These projects are integrated into both self-learning topics and the curriculum.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       LOGO SECTION
+  ══════════════════════════════════ -->
+  <section class="section logo-section" id="logo">
+    <div class="container">
+      <div class="sec-head anim" data-anim="up">
+        <span class="sec-tag">Our Identity</span>
+        <h2 class="sec-title">About the<br/><em>Logo</em></h2>
+      </div>
+      <div class="logo-block">
+        <div class="lb-img-col anim" data-anim="left">
+          <div class="lb-logo-wrap">
+            <div class="lb-logo-rings">
+              <div class="lbr lr1"></div>
+              <div class="lbr lr2"></div>
+              <div class="lbr lr3"></div>
+            </div>
+            <img src="spark.png" alt="SPARK Logo" class="lb-logo-img" />
+            <div class="lb-glow"></div>
+          </div>
+        </div>
+        <div class="lb-text-col anim" data-anim="right" data-delay="100">
+          <h3 class="lb-title">The Meaning Behind the Mark</h3>
+          <p>The logo of the student chapter signifies how we as humans started off with small milestones in technology and to where we have come till now — the transformation of a hand holding a light bulb till using the available technology and tools.</p>
+          <p>Through this logo we spread the awareness of <strong>connecting globally</strong> across the world to contribute in building a sustainable planet through the initiation of this student chapter.</p>
+          <p>Even after this drastic development in technology, we still have concern about the nature around us and the living beings within. Through measures like <strong>SDGs</strong> we aspire to create a balance and make a difference.</p>
+          <div class="lb-quote">"Changing the World — little by little..."</div>
+        </div>
+      </div>
+    </div>
+    <div class="logo-sec-bg"></div>
+  </section>
+
+
+
+  <!-- ══════════════════════════════════
+       DIGNITARIES MESSAGES (Circular Design)
+  ══════════════════════════════════ -->
+  <section class="section dig-section" id="dignitaries">
+    <div class="container">
+      <div class="sec-head anim" data-anim="up">
+        <span class="sec-tag">Leadership Messages</span>
+        <h2 class="sec-title">Words from Our<br/><em>Mentors &amp; Leaders</em></h2>
+        <p class="sec-sub">Guiding SPARK with vision, wisdom and purpose</p>
+      </div>
+      <div class="dig-grid">
+
+        <div class="dig-card anim" data-anim="left" style="--dc:#1E3A8A">
+          <div class="dc-top">
+            <div class="dc-avatar-circ">
+              <img src="https://ui-avatars.com/api/?name=K+N+Subramanya&background=1E3A8A&color=fff&size=128" alt="Principal" />
+            </div>
+            <div class="dc-meta">
+              <strong class="dc-name">Dr. K N Subramanya</strong>
+              <span class="dc-role">Principal, RVCE</span>
+            </div>
+          </div>
+          <div class="dc-reveal">
+            <blockquote class="dc-quote">"The collaboration between RV College of Engineering and IUCEE has flourished for over a decade, driving several impactful initiatives. May the team of 2025–26 take academic excellence to new heights."</blockquote>
+            <a href="#" class="dc-linkedin"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.27c-.96 0-1.75-.79-1.75-1.75s.79-1.75 1.75-1.75 1.75.79 1.75 1.75-.79 1.75-1.75 1.75zm13.5 12.27h-3v-5.6c0-3.37-4-3.12-4 0v5.6h-3v-11h3v1.76c1.39-2.58 7-2.78 7 2.47v6.77z"/></svg> Connect</a>
+          </div>
+        </div>
+
+        <div class="dig-card anim" data-anim="right" data-delay="80" style="--dc:#006064">
+          <div class="dc-top">
+            <div class="dc-avatar-circ">
+              <img src="https://ui-avatars.com/api/?name=K+S+Geetha&background=006064&color=fff&size=128" alt="Vice Principal" />
+            </div>
+            <div class="dc-meta">
+              <strong class="dc-name">Dr. K S Geetha</strong>
+              <span class="dc-role">Vice Principal, RVCE</span>
+            </div>
+          </div>
+          <div class="dc-reveal">
+            <blockquote class="dc-quote">"It is with immense pride that I extend my heartfelt congratulations to the SPARK club. SPARK is shaping students as future leaders."</blockquote>
+            <a href="#" class="dc-linkedin"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.27c-.96 0-1.75-.79-1.75-1.75s.79-1.75 1.75-1.75 1.75.79 1.75 1.75-.79 1.75-1.75 1.75zm13.5 12.27h-3v-5.6c0-3.37-4-3.12-4 0v5.6h-3v-11h3v1.76c1.39-2.58 7-2.78 7 2.47v6.77z"/></svg> Connect</a>
+          </div>
+        </div>
+
+        <div class="dig-card anim" data-anim="left" data-delay="80" style="--dc:#4338CA">
+          <div class="dc-top">
+            <div class="dc-avatar-circ">
+              <img src="https://ui-avatars.com/api/?name=Shanmukha+N&background=4338CA&color=fff&size=128" alt="Faculty Advisor" />
+            </div>
+            <div class="dc-meta">
+              <strong class="dc-name">Dr. Shanmukha N</strong>
+              <span class="dc-role">HOD, Mechanical Engineering</span>
+            </div>
+          </div>
+          <div class="dc-reveal">
+            <blockquote class="dc-quote">"SPARK has emerged as a transformative force, nurturing curiosity and holistic learning. Students are developing technical acumen and essential soft skills."</blockquote>
+            <a href="#" class="dc-linkedin"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.27c-.96 0-1.75-.79-1.75-1.75s.79-1.75 1.75-1.75 1.75.79 1.75 1.75-.79 1.75-1.75 1.75zm13.5 12.27h-3v-5.6c0-3.37-4-3.12-4 0v5.6h-3v-11h3v1.76c1.39-2.58 7-2.78 7 2.47v6.77z"/></svg> Connect</a>
+          </div>
+        </div>
+
+        <div class="dig-card anim" data-anim="right" data-delay="160" style="--dc:#047857">
+          <div class="dc-top">
+            <div class="dc-avatar-circ">
+              <img src="https://ui-avatars.com/api/?name=Prapulla+S+B&background=047857&color=fff&size=128" alt="Faculty Coordinator" />
+            </div>
+            <div class="dc-meta">
+              <strong class="dc-name">Dr. Prapulla S B</strong>
+              <span class="dc-role">Asst. Professor, CSE</span>
+            </div>
+          </div>
+          <div class="dc-reveal">
+            <blockquote class="dc-quote">"Aligned with IUCEE's vision, it encourages student-driven, globally aware, and socially responsible learning. Lead with heart, serve with purpose!"</blockquote>
+            <a href="#" class="dc-linkedin"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.27c-.96 0-1.75-.79-1.75-1.75s.79-1.75 1.75-1.75 1.75.79 1.75 1.75-.79 1.75-1.75 1.75zm13.5 12.27h-3v-5.6c0-3.37-4-3.12-4 0v5.6h-3v-11h3v1.76c1.39-2.58 7-2.78 7 2.47v6.77z"/></svg> Connect</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-stars"></div>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="fb-logo">
+          <img src="spark.png" alt="SPARK" class="fb-logo-img" />
+          <div><span class="fb-name">SPARK</span><span class="fb-sub">IUCEE · RVCE</span></div>
+        </div>
+        <p class="fb-desc">Studying through Projects and Activities for Renewing Knowledge — IUCEE Student Chapter at RV College of Engineering, Bengaluru.</p>
+      </div>
+      <div class="footer-links">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#">Office Bearers</a></li>
+          <li><a href="#">Wings</a></li>
+          <li><a href="#">Activities &amp; Events</a></li>
+          <li><a href="#">Podcasts</a></li>
+          <li><a href="#">More</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h5>Connect</h5>
+        <ul>
+          <li><a href="https://www.instagram.com/spark_iucee_rvce/" target="_blank">Instagram</a></li>
+          <li><a href="https://www.linkedin.com/company/spark-iucee-rvce/" target="_blank">LinkedIn</a></li>
+          <li><a href="mailto:spark.rvce@rvce.edu.in">Email Us</a></li>
+          <li><a href="https://rvce.edu.in" target="_blank">RVCE Website</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-btm">
+      <p>© 2025 SPARK — IUCEE-RVCE Student Chapter · Crafted with ❤️ at RVCE, Bengaluru</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
